@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyVibe | Home</title>
+    <link rel="shortcut icon" href="Logoandblogpics/tasty-vibe-high-resolution-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick="closenavbar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="white"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Forum</a></li>
+            <li><a href="#">Product</a></li>
+            <li>
+                <button>
+                    <a href="#">Login</a>
+                </button>
+            </li>
+        </ul>
+        <ul>
+            <li><a href="#">TastyVibe</a></li>
+            <li class="hideonscreen"><a href="#">Blog</a></li>
+            <li class="hideonscreen"><a href="#">About</a></li>
+            <li class="hideonscreen"><a href="#">Forum</a></li>
+            <li class="hideonscreen"><a href="#">Product</a></li>
+                    <button class="hideonscreen">
+                        <a href="#">Login</a>
+                    </button>
+            </li>
+            <li class="menu"onclick="opennavbar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="28px" viewBox="0 -960 960 960" width="28px" fill="white"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+    <script>
+        function opennavbar(){
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'flex'
+        }
+        function closenavbar(){
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'none'
+        }
+        function addToCart() {
+     alert("Item added to cart successfully!");
+  }
+    </script>
+ <div class="hero">
+        <h2>More Than Taste — It’s a Whole Vibe.</h2><br>
+        <p> Discover food that matches your mood.<br>
+            From crave-worthy recipes to flavor-packed finds,<br>
+            TastyVibe brings the vibe to every bite<br></p>
+
+<div class="div-button">
+    <button class="hero-button"><a href="#">Order Now</a>
+    </button>
+</div>
+    </div>
+
+</div>
+
+<div class="featuring">
+    <div class="chef-detail">        
+        <h2>Meet our chef</h2><br><br>
+        <p><span class="text"> Chef Léo Rivera</span>, the culinary soul behind <br>TastyVibe. Raised in a family where the kitchen <br>was always buzzing with flavor, Léo blends <br>tradition with bold, modern twists. From spicy <br>street food to soulful slow-cooked meals, his <br>creations are rooted in feeling food that <br>tells a story and sets the mood.
+            With over 10 years of experience working in<br> kitchens from Barcelona to Bangkok, Chef Léo<br> brings a global perspective to your plate.<br>At TastyVibe, he's here to help you cook <br>intuitively, explore new tastes, and vibe with every dish.</p>
+    </div>
+    <div class="chef-img">
+    </div>                                          
+</div>
+<div class="latest-dishes">
+    <div class="dish1">
+        <img src="cards images/Asian Cuisine Bowl.jpeg">
+        <h2>Spicy Honey Ramen Bowl</h2>
+        <p>A cozy twist on your late-night favorite. Slow-simmered broth, sweet heat from honey chili oil, and a soft-boiled egg that vibes just right. Comfort<br> food, leveled up.</p>
+        <h2>$13.00</h2><br>
+        <button class="add" onclick="addToCart()">
+            <a href="#">Add to cart</a>
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="white"><path d="M440-600v-120H320v-80h120v-120h80v120h120v80H520v120h-80ZM280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM40-800v-80h131l170 360h280l156-280h91L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68.5-39t-1.5-79l54-98-144-304H40Z"/></svg>
+        </button>
+        <button class="Order">
+            <a href="#"> Order Now</a>
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z"/></svg>
+        </button>
+    </div>
+    <div class="dish2">
+        <img src="cards images/Waffle Dessert Close-Up.jpeg">
+        <h2>Coconut Churro Waffles</h2>
+        <p>Golden, crispy waffles kissed with cinnamon sugar and drizzled with <br>coconut caramel. It’s brunch. It’s dessert. It’s everything.<br></p><br>
+        <h2>$23.00</h2><br>
+     <button onclick="addToCart()">
+            <a href="#">Add to cart</a>
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="white"><path d="M440-600v-120H320v-80h120v-120h80v120h120v80H520v120h-80ZM280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM40-800v-80h131l170 360h280l156-280h91L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68.5-39t-1.5-79l54-98-144-304H40Z"/></svg>
+            </button>
+            <button>
+                <a href="#"> Order Now</a>
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z"/></svg></button>
+    </div>
+    <div class="dish3">
+        <img src="cards images/Grilled Chicken Tacos with Vibrant Salsa and Creamy Drizzle.jpeg">
+        <h2> Mojo Mango Street Tacos</h2>
+        <p>Citrus-marinated chicken, fresh mango salsa, and creamy jalapeño sauce on<br> warm street-style tortillas. One bite = pure sunshine.<br><br>
+        </p>
+        <h2>$19.00</h2><br>
+        <button onclick="addToCart()">
+            <a href="#">Add to cart</a>
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="white"><path d="M440-600v-120H320v-80h120v-120h80v120h120v80H520v120h-80ZM280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM40-800v-80h131l170 360h280l156-280h91L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68.5-39t-1.5-79l54-98-144-304H40Z"/></svg>
+            </button>
+            <button>
+                <a href="#"> Order Now</a>
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z"/></svg>
+            </button>
+    </div>
+    <div class="dish4">
+        <img src="cards images/Colorful Poke Bowl.jpeg">
+        <h2>Miso Maple Glazed Veggie</h2>
+        <p>Roasted seasonal veggies glazed in a sweet-savory miso maple sauce over <br>jasmine rice. Earthy, vibrant, and vibey to the last bite.<br><br></p>
+        <h2>$21.99</h2><br>
+        <button onclick="addToCart()">
+            <a href="#">Add to cart</a>
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="white"><path d="M440-600v-120H320v-80h120v-120h80v120h120v80H520v120h-80ZM280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM40-800v-80h131l170 360h280l156-280h91L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68.5-39t-1.5-79l54-98-144-304H40Z"/></svg>
+            </button>
+            <button>
+                <a href="#"> Order Now</a>
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z"/></svg>
+            </button>
+    </div>
+</div>
+
+</body>
+</html>
